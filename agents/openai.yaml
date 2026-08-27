@@ -1,0 +1,4 @@
+interface:
+  display_name: "包装食品广告片工作流"
+  short_description: "生成关键帧并封装可直接投喂视频模型的完整交接文件夹"
+  default_prompt: "使用 $packaged-food-ad-video-workflow 根据我上传的产品资料生成关键帧和视频生成交接包；不要生成最终视频。"
